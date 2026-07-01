@@ -218,39 +218,39 @@ make help     # full target list
 
 ## Demo
 
-<video src="docs/videos/demo.mp4" controls width="100%"></video>
+[![Watch the demo](docs/screenshots/main.png)](docs/videos/demo.mp4)
 
 <table>
 <tr>
 <td width="49%"><b>Home</b> - get started page</td>
-<td width="49%"><b>Extraction</b> - structured data extracted from raw file</td>
+<td width="49%"><b>Progress</b> - live pipeline progress indicator</td>
 </tr>
 <tr>
 <td><img src="docs/screenshots/main.png" width="100%"></td>
-<td><img src="docs/screenshots/extraction.png" width="100%"></td>
+<td><img src="docs/screenshots/progress.png" width="100%"></td>
 </tr>
 <tr>
 <td><b>Pipeline Trail</b> - real-time agent step stream</td>
-<td><b>Processing (1)</b> - approved invoice, full pipeline pass</td>
+<td><b>Extraction</b> - structured data extracted from raw file</td>
 </tr>
 <tr>
 <td><img src="docs/screenshots/pipeline_trail.png" width="100%"></td>
-<td><img src="docs/screenshots/processing1.png" width="100%"></td>
+<td><img src="docs/screenshots/extraction.png" width="100%"></td>
 </tr>
 <tr>
+<td><b>Processing (1)</b> - approved invoice, full pipeline pass</td>
 <td><b>Processing (2)</b> - rejected invoice, extraction and validation flags</td>
-<td><b>Processing (3)</b> - rejected invoice, VP and Senior Auditor reasoning</td>
 </tr>
 <tr>
+<td><img src="docs/screenshots/processing1.png" width="100%"></td>
 <td><img src="docs/screenshots/processing2.png" width="100%"></td>
-<td><img src="docs/screenshots/processing3.png" width="100%"></td>
 </tr>
 <tr>
-<td><b>Progress</b> - live pipeline progress indicator</td>
+<td><b>Processing (3)</b> - rejected invoice, VP and Senior Auditor reasoning</td>
 <td><b>Invoice History</b> - sortable, filterable history with KPI cards</td>
 </tr>
 <tr>
-<td><img src="docs/screenshots/progress.png" width="100%"></td>
+<td><img src="docs/screenshots/processing3.png" width="100%"></td>
 <td><img src="docs/screenshots/history.png" width="100%"></td>
 </tr>
 </table>
