@@ -218,7 +218,7 @@ make help     # full target list
 
 ## Demo
 
-[![Watch the demo](docs/screenshots/main.png)](docs/videos/demo.mp4)
+<video src="https://github.com/user-attachments/assets/fc2c6717-af0d-4640-9f72-b94a291dacfe" controls width="100%"></video>
 
 <table>
 <tr>
